@@ -1,4 +1,4 @@
-Mechanical Systems# 
+# Mechanical Systems
 ---
 
 [mechanical systems page]
