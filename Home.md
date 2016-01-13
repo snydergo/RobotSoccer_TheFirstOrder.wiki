@@ -6,7 +6,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 
 Division of Labor:
 
-Group 1. Mechanical System.
-Group 2. Motion Control.
-Group 3. Vision and State estimation.
-Group 4. System Architecture and Artificial Intelligence Strategies.
+Group 1. Mechanical System.   
+Group 2. Motion Control.   
+Group 3. Vision and State estimation.   
+Group 4. System Architecture and Artificial Intelligence Strategies.   
