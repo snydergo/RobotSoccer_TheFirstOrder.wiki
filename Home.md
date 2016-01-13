@@ -6,10 +6,10 @@ This wiki will hopefully serve as a record of our team's technical development, 
 
 ### Division of Labor
 
-[[Mechanical Systems|Mechanical Systems]].   
-[[Motion Control|Motion Control]].   
-[[Vision and State estimation|Vision]].   
-[[System Architecture and Artificial Intelligence Strategies|Architecture & Strategy]].   
+[[Mechanical Systems|Mechanical Systems]]   
+[[Motion Control|Motion Control]]   
+[[Vision and State estimation|Vision]]   
+[[System Architecture and Artificial Intelligence Strategies|Architecture & Strategy]]   
 
 ### Team Meeting Minutes
 
