@@ -1,0 +1,12 @@
+# Welcome to the The First Order wiki!
+---
+## ECEN 2016 Senior Project: Robot Soccer
+
+This wiki will hopefully serve as a record of our team's technical development, design process, observations, and meeting notes. This project builds heavily off of the ECEN junior core and provides an opportunity to combine many different disciplines in a single project. For this project the responsibilities have been divided into roughly four different categories.
+
+Division of Labor:
+
+Group 1. Mechanical System.
+Group 2. Motion Control.
+Group 3. Vision and State estimation.
+Group 4. System Architecture and Artificial Intelligence Strategies.
