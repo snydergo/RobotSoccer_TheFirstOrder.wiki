@@ -13,7 +13,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 
 ### Team Meeting Minutes
 
-[[Week 1|Week 1]]   
-[[Week 2|Week 2]]
-[[Week 3|Week 3]]
-[[Week 4|Week 4]]
+[[Week 1|Week 1]]      
+[[Week 2|Week 2]]   
+[[Week 3|Week 3]]   
+[[Week 4|Week 4]]   
