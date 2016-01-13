@@ -8,8 +8,8 @@ This wiki will hopefully serve as a record of our team's technical development, 
 
 [[Mechanical Systems|Mechanical Systems]]   
 [[Motion Control|Motion Control]]   
-[[Vision and State estimation|Vision]]   
-[[System Architecture and Artificial Intelligence Strategies|Architecture & Strategy]]   
+[[Vision & State Estimation|Vision]]   
+[[System Architecture & Artificial Intelligence Strategies|Architecture & Strategy]]   
 
 ### Team Meeting Minutes
 
