@@ -20,13 +20,31 @@ This wiki will hopefully serve as a record of our team's technical development, 
 
 
 ### Architecture Notes
+
   1) strategies will be chosen/changed depending upon the state of field, score, what positions the other teams bots play this will all be wrapped in a class called GameStatus which will be receiving a lot of input from vision code.
+  
   2) Then depending on the GameStatus class that will be checked periodically (maybe each time a goal is scored) will decide whether it needs to switch the current strategy. Ej. We are ahead by a few points strategy changes to guarding goal and kicking ball to other side or when down taking a more aggressive strategy where both are attacking, etc.
 
 
 Classes to implement
 
-Vision
+[Vision Folder Classes]
+  *
+
+[Robot Folder Classes]
+  *Control
+  *Calibrate - Class that makes sure the max speed for robot is calibrated correctly for better control of Robot
+  *MotorControl - actual control of motors and the communication between motors and Odroid. 
+  *GameStatus - Data Structure that contains all needed information about the field and opponent positions
+  *Strategy - Contains class that represents strategies which implement multiple plays and positions
+  *Play - Plays that are made up of combination of skills to accomplish a task
+  *Skill - abilities of robot that use a variety of utility controls, ej dribble, shoot, pass, etc
+  *Utility - actual input and control that is put into the robot, ej turn, move forward, disengage kicker etc.
+
+[Simulation Folder]
+
+
+
 
 
 
