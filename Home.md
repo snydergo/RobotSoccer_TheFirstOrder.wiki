@@ -45,7 +45,12 @@ Classes to implement
 **Simulation Folder**
 * All simulations grabbed from previous years.
 * our actual simulation
-
+* Current Strategies defense strategy 1stBot2ndBot_1stBot2ndBot offense strategy 
+  - GoalAttackBall_BothSplitAttackGoal
+  - GoalAttackBall_PassShoot
+  - GoalAttackBall_ShootScreen
+  - SplitGoal_GoalAttackBall
+  - etc
 
 
 
