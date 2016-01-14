@@ -29,10 +29,10 @@ This wiki will hopefully serve as a record of our team's technical development, 
 Classes to implement
 
 [Vision Folder Classes]
-  *
+* VisionData - class that grabs info from the Camera and translates it into userful information to send to Robot Code
+* VisionCommunicator - class that handles handshakes and conveying of info to the Robot
 
 [Robot Folder Classes]
-
 * Control
 * Calibrate - Class that makes sure the max speed for robot is calibrated correctly for better control of Robot
 * MotorControl - actual control of motors and the communication between motors and Odroid. 
@@ -43,6 +43,8 @@ Classes to implement
 * Utility - actual input and control that is put into the robot, ej turn, move forward, disengage kicker etc.
 
 [Simulation Folder]
+* All simulations grabbed from previous years.
+* our actual simulation
 
 
 
