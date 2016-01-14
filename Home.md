@@ -21,7 +21,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 
 ### Architecture Notes
   1) strategies will be chosen/changed depending upon the state of field, score, what positions the other teams bots play this will all be wrapped in a class called GameStatus which will be receiving a lot of input from vision code.
-##  2) Then depending on the GameStatus class that will be checked periodically (maybe each time a goal is scored) will decide whether it needs to switch the current strategy. Ej. We are ahead by a few points strategy changes to guarding goal and kicking ball to other side or when down taking a more aggressive strategy where both are attacking, etc.
+#  2) Then depending on the GameStatus class that will be checked periodically (maybe each time a goal is scored) will decide whether it needs to switch the current strategy. Ej. We are ahead by a few points strategy changes to guarding goal and kicking ball to other side or when down taking a more aggressive strategy where both are attacking, etc.
 
 
 Classes to implement
