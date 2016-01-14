@@ -33,14 +33,14 @@ Classes to implement
 
 [Robot Folder Classes]
 
-*Control
-*Calibrate - Class that makes sure the max speed for robot is calibrated correctly for better control of Robot
-*MotorControl - actual control of motors and the communication between motors and Odroid. 
-*GameStatus - Data Structure that contains all needed information about the field and opponent positions
-*Strategy - Contains class that represents strategies which implement multiple plays and positions
-*Play - Plays that are made up of combination of skills to accomplish a task
-*Skill - abilities of robot that use a variety of utility controls, ej dribble, shoot, pass, etc
-*Utility - actual input and control that is put into the robot, ej turn, move forward, disengage kicker etc.
+* Control
+* Calibrate - Class that makes sure the max speed for robot is calibrated correctly for better control of Robot
+* MotorControl - actual control of motors and the communication between motors and Odroid. 
+* GameStatus - Data Structure that contains all needed information about the field and opponent positions
+* Strategy - Contains class that represents strategies which implement multiple plays and positions
+* Play - Plays that are made up of combination of skills to accomplish a task
+* Skill - abilities of robot that use a variety of utility controls, ej dribble, shoot, pass, etc
+* Utility - actual input and control that is put into the robot, ej turn, move forward, disengage kicker etc.
 
 [Simulation Folder]
 
