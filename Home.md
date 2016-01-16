@@ -22,7 +22,10 @@ This wiki will hopefully serve as a record of our team's technical development, 
 * Odroid
   - 
 * Logic Converters
-  - [[Layout|http://cdn.sparkfun.com/datasheets/BreakoutBoards/Logic_Level_Bidirectional.pdf]
+  - [Layout](http://cdn.sparkfun.com/datasheets/BreakoutBoards/Logic_Level_Bidirectional.pdf)
+  - [Details of Functionality](http://cdn.sparkfun.com/datasheets/BreakoutBoards/BSS138.pdf)
+  - [Hookup Guide](http://cdn.sparkfun.com/datasheets/BreakoutBoards/BSS138.pdf)
+
 ### Architecture Notes
 
   1) strategies will be chosen/changed depending upon the state of field, score, what positions the other teams bots play this will all be wrapped in a class called GameStatus which will be receiving a lot of input from vision code.
@@ -55,7 +58,6 @@ Classes to implement
   - GoalAttackBall_ShootScreen
   - SplitGoal_GoalAttackBall
   - etc
-
 
 
 
