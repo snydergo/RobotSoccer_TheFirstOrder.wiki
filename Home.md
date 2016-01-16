@@ -34,3 +34,4 @@ This wiki will hopefully serve as a record of our team's technical development, 
   - [Main Page](https://fmcc.faulhaber.com/details/overview/PGR_4745_13831/PGR_13831_13812/en/GLOBAL/)
 * Step-Down voltage Regulators
   - [Main Page](https://www.pololu.com/product/2110)
+  - [Data Sheet](http://www.robotshop.com/media/files/pdf/datasheet-2110.pdf)
