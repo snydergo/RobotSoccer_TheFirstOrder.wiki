@@ -32,3 +32,5 @@ This wiki will hopefully serve as a record of our team's technical development, 
   - [User Manual](https://fmcc.faulhaber.com/resources/img/EN_IE2-1024_DFF.PDF)
   - [Technical Info](https://fmcc.faulhaber.com/resources/img/EN_TECHNICAL_INFORMATION.PDF)
   - [Main Page](https://fmcc.faulhaber.com/details/overview/PGR_4745_13831/PGR_13831_13812/en/GLOBAL/)
+* Step-Down voltage Regulators
+  - [Main Page](https://www.pololu.com/product/2110)
