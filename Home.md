@@ -30,4 +30,4 @@ This wiki will hopefully serve as a record of our team's technical development, 
   - [Other Resources](http://www.rhydolabz.com/index.php?main_page=product_info&products_id=2084)
 * Faulhaber Motors
   - [User Manual](https://fmcc.faulhaber.com/resources/img/EN_IE2-1024_DFF.PDF)
-
+  - [Technical Info](https://fmcc.faulhaber.com/resources/img/EN_TECHNICAL_INFORMATION.PDF)
