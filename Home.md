@@ -18,7 +18,11 @@ This wiki will hopefully serve as a record of our team's technical development, 
 [[Week 3: Simulation|Week 3]]   
 [[Week 4: Prototyping|Week 4]]   
 
-
+### Important Links
+* Odroid
+  - 
+* Logic Converters
+  - [[Layout|http://cdn.sparkfun.com/datasheets/BreakoutBoards/Logic_Level_Bidirectional.pdf]
 ### Architecture Notes
 
   1) strategies will be chosen/changed depending upon the state of field, score, what positions the other teams bots play this will all be wrapped in a class called GameStatus which will be receiving a lot of input from vision code.
