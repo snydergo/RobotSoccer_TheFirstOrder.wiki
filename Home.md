@@ -23,8 +23,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
   - [layout](http://dn.odroid.com/5422/ODROID-XU3/Schematics/XU4_HIGHTOPSILK.png)
 * Logic Converters
   - [Layout](http://cdn.sparkfun.com/datasheets/BreakoutBoards/Logic_Level_Bidirectional.pdf)
-  - [Details of Functionality](http://cdn.sparkfun.com/datasheets/BreakoutBoards/BSS138.pdf)
-  - [Lookup Guide](http://cdn.sparkfun.com/datasheets/BreakoutBoards/BSS138.pdf)
+  - [Lookup Guide](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide)
 * RoboClaw Motors
   - [User Manual](http://www.rhydolabz.com/documents/roboclaw_user_manual.pdf)
   - [Other Resources](http://www.rhydolabz.com/index.php?main_page=product_info&products_id=2084)
