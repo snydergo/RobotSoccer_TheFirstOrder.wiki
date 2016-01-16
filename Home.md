@@ -21,6 +21,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 ### Important Links
 * Odroid
   - [layout](http://dn.odroid.com/5422/ODROID-XU3/Schematics/XU4_HIGHTOPSILK.png)
+  - [Block Diagram and Schematic](http://odroid.com/dokuwiki/doku.php?id=en:xu4_hardware)
 * Logic Converters
   - [Layout](http://cdn.sparkfun.com/datasheets/BreakoutBoards/Logic_Level_Bidirectional.pdf)
   - [Lookup Guide](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide)
