@@ -25,7 +25,9 @@ This wiki will hopefully serve as a record of our team's technical development, 
 * Logic Converters
   - [Layout](http://cdn.sparkfun.com/datasheets/BreakoutBoards/Logic_Level_Bidirectional.pdf)
   - [Lookup Guide](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide)
-* RoboClaw Motors
+* RoboClaw
   - [User Manual](http://www.rhydolabz.com/documents/roboclaw_user_manual.pdf)
   - [Other Resources](http://www.rhydolabz.com/index.php?main_page=product_info&products_id=2084)
+* Faulhaber Motors
+  - [User Manual](https://fmcc.faulhaber.com/resources/img/EN_IE2-1024_DFF.PDF)
 
