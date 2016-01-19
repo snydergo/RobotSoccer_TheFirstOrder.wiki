@@ -17,7 +17,7 @@ Classes to implement
 * Control
 * Calibrate - Class that makes sure the max speed for robot is calibrated correctly for better control of Robot
 * MotorControl - actual control of motors and the communication between motors and Odroid. 
-* GameStatus - Data Structure that contains all needed information about the field and opponent positions
+* GameStatus - Data Structure that contains all needed information about the field and opponent positions, This might need have two variables two variables to account for camera latency.
 * Strategy - Contains class that represents strategies which implement multiple plays and positions
 * Play - Plays that are made up of combination of skills to accomplish a task
 * Skill - abilities of robot that use a variety of utility controls, ej dribble, shoot, pass, etc
