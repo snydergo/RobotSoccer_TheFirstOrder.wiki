@@ -14,6 +14,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 ### Team Resources
 
 [[Functional Design Specifications|FSD]]
+[[Concept Selection|Concept Selection]]
 
 ### Important Links
 * Odroid
