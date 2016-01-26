@@ -11,7 +11,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 [[Vision & State Estimation|Vision]]   
 [[System Architecture & Artificial Intelligence Strategies|Architecture & Strategy]]   
 
-### Team Resources
+### Team Development Documentation
 
 [[Functional Design Specifications|FSD]]   
 [[Concept Selection|Concept Selection]]   
