@@ -7,7 +7,7 @@ ___
   2) Then depending on the GameStatus class that will be checked periodically (maybe each time a goal is scored) will decide whether it needs to switch the current strategy. Ej. We are ahead by a few points strategy changes to guarding goal and kicking ball to other side or when down taking a more aggressive strategy where both are attacking, etc.
 
 
-Classes to implement
+### Classes to implement
 
 **Vision Folder Classes**
 * VisionData - class that grabs info from the Camera and translates it into userful information to send to Robot Code
