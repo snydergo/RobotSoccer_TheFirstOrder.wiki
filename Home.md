@@ -11,12 +11,9 @@ This wiki will hopefully serve as a record of our team's technical development, 
 [[Vision & State Estimation|Vision]]   
 [[System Architecture & Artificial Intelligence Strategies|Architecture & Strategy]]   
 
-### Team Meeting Minutes
+### Team Resources
 
-[[Week 1: Orientation|Week 1]]      
-[[Week 2: Initialization|Week 2]]   
-[[Week 3: Simulation|Week 3]]   
-[[Week 4: Prototyping|Week 4]]   
+[[Functional Design Specifications|FSD]]
 
 ### Important Links
 * Odroid
