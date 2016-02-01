@@ -11,6 +11,13 @@ This wiki will hopefully serve as a record of our team's technical development, 
 [[Vision & State Estimation|Vision]]   
 [[System Architecture & Artificial Intelligence Strategies|Architecture & Strategy]]   
 
+### Vision Deliverables
+- ball position and velocity
+- robot position and velocity
+- opponent position and velocity
+- all coordinates are from the center of field in cm
+- all velocities are in x,y cm/s
+
 ### Team Development Documentation
 
 [[Functional Design Specifications|FSD]]   
