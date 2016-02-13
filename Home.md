@@ -11,12 +11,11 @@ This wiki will hopefully serve as a record of our team's technical development, 
 [[Vision & State Estimation|Vision]]   
 [[System Architecture & Artificial Intelligence Strategies|Architecture & Strategy]]   
 
-### Vision Deliverables
-- ball position and velocity
-- robot position and velocity
-- opponent position and velocity
-- all coordinates are from the center of field in cm
-- all velocities are in x,y cm/s
+### running executables
+- run vision: rosrun robot_soccer RobotVision src/robot_soccer/vision/robot_vision/param.json
+- run AI: rosrun robot_soccer MainControl
+- run controller: rosrun robot_soccer subscriber_CtrlMsg.py
+- don't forget to source ~/catkin_ws/devel/setup.bash 
 
 ### Team Development Documentation
 
