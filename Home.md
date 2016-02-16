@@ -15,6 +15,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 - run vision: rosrun robot_soccer RobotVision src/robot_soccer/vision/robot_vision/param.json
 - run AI: rosrun robot_soccer MainControl
 - run controller: rosrun robot_soccer subscriber_CtrlMsg.py
+- connect to odroid: ssh odroid@192.168.1.48
 - don't forget to source ~/catkin_ws/devel/setup.bash 
 
 ### Team Development Documentation
