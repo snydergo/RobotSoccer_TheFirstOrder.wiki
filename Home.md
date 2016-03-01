@@ -16,7 +16,8 @@ This wiki will hopefully serve as a record of our team's technical development, 
 - run AI: rosrun robot_soccer MainControl
 - run controller: rosrun robot_soccer subscriber_CtrlMsg.py
 - connect to odroid: ssh odroid@192.168.1.34
-- don't forget to source ~/catkin_ws/devel/setup.bash 
+- run Gazebo: roslaunch walle soccer.launch
+-- if it Gazebo doesn't work you may need to restart the terminal
 
 ### Team Development Documentation
 
