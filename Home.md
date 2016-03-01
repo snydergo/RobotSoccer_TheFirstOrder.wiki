@@ -17,7 +17,7 @@ This wiki will hopefully serve as a record of our team's technical development, 
 - run controller: rosrun robot_soccer subscriber_CtrlMsg.py
 - connect to odroid: ssh odroid@192.168.1.34
 - run Gazebo: roslaunch walle soccer.launch
--- if it Gazebo doesn't work you may need to restart the terminal
+- if Gazebo doesn't work you may need to restart the terminal
 
 ### Team Development Documentation
 
