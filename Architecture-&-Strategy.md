@@ -37,8 +37,13 @@ ___
 
 ### DEBUG OPTION FOR MAINCONTROL
  I added a debug option for maincontrol that you run in the cmd line that allows the user to input specific commands to the robot and see how the robot responds.
+
   1) when wanting to run MainControl put debug as argument param
+
        * rosrun robot_soccer MainControl debug 
+
   2) You need to start the subscriber that allows user input. You run this by running the debug subscriber. run the command that is below
+
        * rosrun robot_soccer debug
+
   3) The window that you ran the debug subscriber in will prompt you and ask you for the CMDTYPE and then the arguments that apply. If you want to exit the program you need to type q or quit in the CMDTYPE prompt
