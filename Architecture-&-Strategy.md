@@ -35,6 +35,10 @@ ___
 
 ### Implementation of ROS
 
+### Path Planning
+
+[Kapal path planning library](https://github.com/elben/kapal) for Python
+
 ### DEBUG OPTION FOR MAINCONTROL
  I added a debug option for maincontrol that you run in the cmd line that allows the user to input specific commands to the robot and see how the robot responds.
 
