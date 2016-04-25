@@ -16,14 +16,23 @@ This contains values accessed by various different files like pid constants and 
 
 ## manual.py
 Allows for manual control of the robot. Reads keyboard input using getch and translates received input into a motor command.
+
 w: Forward
+
 a: Left
+
 s: Back
+
 d: Right
+
 q: Rotate counter-clockwise
+
 e: Rotate clockwise
+
 f: Kick
+
 space: Stop
+
 k: Kill (stop robot)
 
 ## roboControl.py
