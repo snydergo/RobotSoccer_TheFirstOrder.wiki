@@ -1,7 +1,11 @@
 # Mechanical Systems
 ---
 
-## Using CAD
+## PCB Design
+
+We designed two custom PCB boards for each robot. The first board primarily connected the motors to the Roboclaws and provided a bus to the second board which housed the AND-gate, voltage regulator, battery connector, and connections to the Odroid. The design was completed in Eagle, a free PCB board CAD tool. It is used heavily by the hobby and academic community. These boards proved to be very helpful as they significantly cut down on wiring and made constructing a second robot much simpler. It was also quite humorous that they served as fuses a couple times. When a dangerous current spike occurred the thin copper traces connecting the power sources would break, killing the surge. In retrospect, we should have made the voltage source traces larger and also have put in more circuitry to control the voltage from the batteries, which was often a little to large for the motors. Our board files are also available in the repository.
+
+## Solidworks: 3D CAD
 
 We relied heavily on CAD to design the layout of our physical system. We pretty much 3D modeled every part on our robot in Solidworks. This allowed us to verify everything would fit together before cutting anything and helped us get a visual for what the robot would look like. Doing so also made it convenient to have the laser cutter cut all the hardware/fastener holes so there was a minimum of drilling the plastic tiers. Our 3D files are available in the repository. We discovered [GrabCAD](http://grabcad.com) was a great resource for finding a couple parts (including the Odroid) that had already been modeled. If you choose to use GrabCAD as a resource, be sure to contribute back to the open source community and upload the parts you model. Solidworks is an excellent choice for 3D modeling as is an industrial standard.
 
