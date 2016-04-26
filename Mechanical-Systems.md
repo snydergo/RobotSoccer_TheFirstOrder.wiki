@@ -7,7 +7,12 @@ We designed two custom PCB boards for each robot. The first board primarily conn
 
 ## Solidworks: 3D CAD
 
-We relied heavily on CAD to design the layout of our physical system. We pretty much 3D modeled every part on our robot in Solidworks. This allowed us to verify everything would fit together before cutting anything and helped us get a visual for what the robot would look like. Doing so also made it convenient to have the laser cutter cut all the hardware/fastener holes so there was a minimum of drilling the plastic tiers. Our 3D files are available in the repository. We discovered [GrabCAD](http://grabcad.com) was a great resource for finding a couple parts (including the Odroid) that had already been modeled. If you choose to use GrabCAD as a resource, be sure to contribute back to the open source community and upload the parts you model. Solidworks is an excellent choice for 3D modeling as is an industrial standard. The complete robot assembly is listed as _robot.SLDASM_. All the individual parts can be opened from this assembly view.
+We relied heavily on CAD to design the layout of our physical system. We pretty much 3D modeled every part on our robot in Solidworks. This allowed us to verify everything would fit together before cutting anything and helped us get a visual for what the robot would look like. Doing so also made it convenient to have the laser cutter cut all the hardware/fastener holes so there was a minimum of drilling the plastic tiers. Our 3D files are available in the repository. We discovered [GrabCAD](http://grabcad.com) was a great resource for finding a couple parts (including the Odroid) that had already been modeled. If you choose to use GrabCAD as a resource, be sure to contribute back to the open source community and upload the parts you model. Solidworks is an excellent choice for 3D modeling as is an industrial standard. The complete robot assembly is listed as _robot.SLDASM_. All the individual parts can be opened from this assembly view. The three tiers of the robot were fabricated based on these models. The tiers are a 3D part, but the BYU ECEN shop requires a 2D .SVG file. In order to have these laser cut follow the following instructions:
+
+1. Open tiers.SLDDRW (this is the 2D drawing file which contains all three tiers)
+2. Export this Solidworks drawing as an Adobe Illustrator file (.AI)
+3. Use an online converter to convert from .AI to .SVG
+4. Ensure there is at least one dimension on the part so that the shop can appropriately scale the .SVG file if the dimensions are not included.
 
 ## Robot Shape
 
